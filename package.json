@@ -1,0 +1,18 @@
+{
+  "name": "hellow_word",
+  "version": "1.0.0",
+  "description": "A minimal hello-world web application used to demonstrate the Cloud Agent development environment.",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
